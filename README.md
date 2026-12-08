@@ -1,3 +1,8 @@
+> [!NOTE]
+>
+> This project has been superseded by [HMCLauncher-rs](https://github.com/HMCL-dev/HMCLauncher-rs).
+> 
+
 # HMCLauncher for Windows
 
 HMCL Launcher for Windows.
